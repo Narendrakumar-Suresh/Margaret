@@ -9,6 +9,7 @@ wheels/
 # Virtual environments
 .venv
 .ruff_cache/
-librispeech_460/
+corpus/
 
 all_text.txt
+.env

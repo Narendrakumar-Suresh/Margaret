@@ -84,7 +84,7 @@ text = open("librispeech_460/shard_0000/text.txt", encoding="utf-8").read().spli
 
 offsets = np.concatenate([[0], np.cumsum(lens)])
 i = 3
-wav = audio[offsets[i]:offsets[i + 1]].astype(np.float32) / 32768.0
+wav = audio[offsets[i] : offsets[i + 1]].astype(np.float32) / 32768.0
 print(text[i], wav.shape)
 ```
 
@@ -94,6 +94,7 @@ Text is lowercased everywhere it is used: tokenizer training, training labels, a
 
 ```python
 import re
+
 
 def normalize(s: str) -> str:
     s = re.sub(r"[^a-z' ]", " ", s.lower())
